@@ -1,5 +1,6 @@
 - **行动手册**: 
     + PRD:[微信群规](https://github.com/OpenMindClub/PRD/wiki/Rule4wxGroup)
+        * [群交流考](WIPgrpChatCulture)
     + [f2f流程](https://github.com/OpenMindClub/PRD/wiki/Rule4MaillingList)
     + [C2T2 活动](https://github.com/OpenMindClub/PRD/wiki/EventC2T2)
 - **内部规约**: 
